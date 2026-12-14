@@ -1,10 +1,9 @@
 {
   "layer": "api_core",
-  "build_sha": "nogit-a42462b56e",
+  "build_sha": "6707c7fd-3c8eff5afb",
   "hardware": "Apple M5 (16 GB unified memory, macOS 26.3.1)",
   "evidence": {
-    "swift_unit_tests": "scripts/run_core_tests.sh (TC-API-001, TC-API-002, TC-API-005, TC-API-007)",
-    "python_unit_tests": "daemon/tests/test_pipeline.py::run_unit_tests",
+    "swift_and_python_rc": 0,
     "benchmark_log": ".harness/logs/benchmarks.json",
     "median_e2e_ms": 793,
     "median_asr_ms": 623,

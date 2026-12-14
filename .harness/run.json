@@ -1,11 +1,16 @@
 {
-  "app_pid": 54174,
-  "harness_version": "0.1.4",
+  "app_pid": 11709,
+  "harness_version": "1.0.0",
   "last_build_rc": 0,
-  "live_build_sha": "nogit-2e439ab5f9",
+  "live_build_sha": "6707c7fd-3c8eff5afb",
   "pinned_skills": {
-    "SKILL.md": "f5a3223772e9abfced34d5cabf331a1eb0b8c1b7a2fcd3480c514629df8bb3c8",
-    "references/taste-model.md": "84ae86e9d7e43f50183e47c8af757390935e28dc0d87ffc9b8c78b0339ad0969"
+    "SKILL.md": "ea7c57a4c956dd6124572ce62baa0148eda683f65881eef68becf1fe326db918",
+    "references/taste-model.md": "7304c77ece6fee51bd22d43006406e71e9489e07621ff488f17ed74f05ccf03b",
+    "references/metapatterns.md": "16d485a50504c2596945c26f65cc16ef93b22134cda70e4b5b12df753b9f2731",
+    "references/flagship-skills-manifest.json": "60020d82a4a67e67f9c134ef0d74ed1310ba60b777e763facfe2356f516a08a3",
+    "references/ui-craft-impeccable.md": "926ac574ba245aca54bc24172d2c9029e888b08e54a2b6cb94b010d80c643923",
+    "scripts/harness_cli.py": "6f019cef788dbbcaf84eb2e42fc2338bb48b8002e69d3d3a11644bc47232ed08",
+    "scripts/complexity_audit.py": "142af82f77f91905cdaa9ad995a2846819a9fa6d0354a425c8088fb2490317a8"
   },
   "pinned_verifiers": {
     ".contracts/gates/regression-lifecycle-continuity.json": "2eb66ab7d0758086bb3f3c637ffad7bfab95f57bb2cd4deccffb7ad4388a9a24",
@@ -30,6 +35,8 @@
   },
   "project_name": "Cadence",
   "target": "swift-macos",
-  "updated_at": "2026-12-14T06:24:31Z",
-  "workspace_build_sha": "nogit-2e439ab5f9"
+  "updated_at": "2026-12-14T08:27:01Z",
+  "workspace_build_sha": "6707c7fd-3c8eff5afb",
+  "app_pgid": 11709,
+  "oneshot_verified": false
 }

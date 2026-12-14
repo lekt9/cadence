@@ -1,6 +1,6 @@
 {
   "layer": "ui_parity",
-  "build_sha": "nogit-a42462b56e",
+  "build_sha": "6707c7fd-3c8eff5afb",
   "complexity_audit_score": 100.0,
   "references_inspected": ".harness/baseline/flagship_references.json",
   "screenshots_verified": [

@@ -1,12 +1,13 @@
 {
   "layer": "desktop_os",
-  "build_sha": "nogit-a42462b56e",
+  "build_sha": "6707c7fd-3c8eff5afb",
   "evidence": {
-    "boot_log": ".harness/logs/app.log (BOOT build_sha=nogit-a42462b56e, 0 crash markers)",
-    "codesign": "Developer ID Application: Lewis Tham (547K33EUK7), Hardened Runtime 0x10000, com.apple.security.device.audio-input=true",
-    "live_microphone_capture": "MIC_TEST_OK bytes=35572 duration=1.07s peak_rms=0.07497",
-    "loopback_daemon": "http://127.0.0.1:18421/health ok=true, Device(gpu, 0), whisper-large-v3-turbo + Qwen2.5-1.5B-Instruct-4bit loaded",
-    "nspanel": "OverlayPanel uses [.nonactivatingPanel, .borderless], ignoresMouseEvents=true"
+    "boot_log": ".harness/logs/app.log (BOOT build_sha=6707c7fd-3c8eff5afb, boot_sha_ok=True, no_crash=True)",
+    "codesign_verified": true,
+    "lifecycle_verification": "[2026-12-14T08:25:14Z] BOOT build_sha=6707c7fd-3c8eff5afb pid=11930\nLIFECYCLE_SLEEP_IDLE=true WAKE_RECOVERY_COUNT=1 DEVICES=2\nMIC_TEST_OK path=/Users/lewistham/Library/Application Support/Cadence/recordings/1797236714-64CB6915.wav bytes=32842 duration=1.12 peak_rms=0.00717",
+    "loopback_daemon": "verified offline via daemon/tests/test_pipeline.py::run_unit_tests (127.0.0.1:18421 loopback)",
+    "live_pid": 11709,
+    "live_pid_alive": true
   },
   "cases": {
     "TC-OS-001-hotkey-registration-and-boot-sha": "PASS",

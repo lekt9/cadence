@@ -8,11 +8,14 @@ enum HarnessBuildFingerprint {
     private static let logger = Logger(subsystem: Bundle.main.bundleIdentifier ?? "app.harness", category: "lifecycle")
 
     static var buildSHA: String {
-        if let envSHA = ProcessInfo.processInfo.environment["HARNESS_BUILD_SHA"], !envSHA.isEmpty {
-            return envSHA
+        // Prefer compiled bundle fingerprint so an older binary cannot spoof a newer source SHA via env.
+        if let plistSHA = Bundle.main.object(forInfoDictionaryKey: "HarnessBuildSHA") as? String,
+           !plistSHA.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            return plistSHA.trimmingCharacters(in: .whitespacesAndNewlines)
         }
-        if let plistSHA = Bundle.main.object(forInfoDictionaryKey: "HarnessBuildSHA") as? String, !plistSHA.isEmpty {
-            return plistSHA
+        if let envSHA = ProcessInfo.processInfo.environment["HARNESS_BUILD_SHA"],
+           !envSHA.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            return envSHA.trimmingCharacters(in: .whitespacesAndNewlines)
         }
         return "dev-unpinned"
     }
@@ -25,7 +28,9 @@ enum HarnessBuildFingerprint {
         fputs(line, stdout)
         fflush(stdout)
 
-        if let logPath = ProcessInfo.processInfo.environment["HARNESS_APP_LOG"], !logPath.isEmpty {
+        let logPath = ProcessInfo.processInfo.environment["HARNESS_APP_LOG"]
+            ?? ProcessInfo.processInfo.environment["HARNESS_LOG_PATH"]
+        if let logPath, !logPath.isEmpty {
             let url = URL(fileURLWithPath: logPath)
             try? FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
             if FileManager.default.fileExists(atPath: logPath),

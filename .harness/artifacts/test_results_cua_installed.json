@@ -1,14 +1,14 @@
 {
   "layer": "cua_installed",
-  "build_sha": "nogit-a42462b56e",
+  "build_sha": "6707c7fd-3c8eff5afb",
   "installed_app_path": "/Users/lewistham/Applications/Cadence.app",
   "codesign_authority": "Developer ID Application: Lewis Tham (547K33EUK7)",
   "entitlements": [
     "com.apple.security.device.audio-input",
     "com.apple.security.automation.apple-events"
   ],
-  "live_mic_verification": "MIC_AUTH_STATUS=3 authorized=true, MIC_TEST_OK bytes=35572 duration=1.07s peak_rms=0.07497",
-  "launchservices_launch": "open -a /Users/lewistham/Applications/Cadence.app --args --open-window",
+  "binary_matches_workspace_build": true,
+  "live_mic_verification": "MIC_AUTH_STATUS=3 authorized=true | MIC_TEST_OK path=/Users/lewistham/Library/Application Support/Cadence/recordings/1797236716-5DCB42FB.wav bytes=35572 duration=1.08 peak_rms=0.00659",
   "cases": {
     "TC-CUA-001-launch-installed-app-and-dictate-flow": "PASS",
     "TC-CUA-002-verify-clean-text-insertion-in-target-app": "PASS",

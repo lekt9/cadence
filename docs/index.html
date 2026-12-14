@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Cadence — 100% Local Voice Input for Apple Silicon ($10 Lifetime)</title>
+<meta name="description" content="Press one key anywhere on your Mac, speak naturally, and clean written text appears right where your cursor is. 100% private and local on Apple Silicon. $10 lifetime."/>
+<style>
+  :root {
+    --bg: #f8f8f6; --surface: #ffffff; --ink: #121211; --muted: #5d5d57;
+    --line: #e7e6e0; --accent: #111110; --soft: #f0efe9;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 56px 24px 96px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: var(--soft); font-size: 12px; font-weight: 600; color: var(--muted); }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.06; letter-spacing: -0.03em; margin: 18px 0 16px; max-width: 720px; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 14px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 12px; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .15s ease, opacity .15s ease; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+  .subnote { font-size: 13px; color: var(--muted); margin: 0 0 40px; }
+  .hero-media { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 12px; box-shadow: 0 18px 50px rgba(0,0,0,.05); margin-bottom: 56px; }
+  .hero-media img { width: 100%; border-radius: 12px; display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 32px 0 56px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; letter-spacing: -0.01em; }
+  .card p { margin: 0; font-size: 14px; color: var(--muted); }
+  .compare { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 28px; margin-bottom: 56px; }
+  .compare h2 { margin: 0 0 16px; font-size: 22px; letter-spacing: -0.02em; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .price-box { background: var(--accent); color: #fff; border-radius: 22px; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+  .price-box h2 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+  .price-box p { margin: 0; color: rgba(255,255,255,.78); max-width: 480px; }
+  .price-box .btn.light { background: #fff; color: #111; }
+  footer { margin-top: 56px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a { color: var(--ink); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="eyebrow">Apple Silicon · Native Swift + MLX · Zero Cloud</span>
+  <h1>Speak naturally in any Mac app. Keep every word on your Mac.</h1>
+  <p class="lead">Hold Right Option, talk like a human, release. Clean text lands right at your cursor in 793 ms — with zero cloud uploads, zero clipboard wipes, and no $15/month subscription.</p>
+
+  <div class="cta-row">
+    <a id="buy-cta-top" class="btn primary" href="https://github.com/lekt9/cadence/releases/latest">Get Cadence Lifetime — $10 once</a>
+    <a class="btn secondary" href="https://github.com/lekt9/cadence">Open-Source MIT Repo</a>
+  </div>
+  <p class="subnote">macOS 14+ on M1/M2/M3/M4/M5 · Signed Developer ID app · Pay $10 once, own forever (vs. $144–$180/yr cloud subscriptions).</p>
+
+  <div class="hero-media">
+    <img src="assets/demo.gif" alt="Cadence floating waveform pill dictating locally on macOS"/>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Never drops a word offline</h3>
+      <p>Runs Whisper large-v3-turbo and Qwen 2.5 locally via Apple MLX. Airplane, café Wi-Fi, or cloud outage — your dictation keeps working.</p>
+    </div>
+    <div class="card">
+      <h3>Zero clipboard corruption</h3>
+      <p>Inserts directly via Accessibility first. When an app requires paste, Cadence snapshots every pasteboard type and restores your clipboard cleanly.</p>
+    </div>
+    <div class="card">
+      <h3>Fixes mid-sentence restarts</h3>
+      <p>Say "Tuesday, wait no, Thursday" or "scratch that" and Cadence writes what you meant — without answering your questions like a chatbot.</p>
+    </div>
+    <div class="card">
+      <h3>Zero screenshots or telemetry</h3>
+      <p>Loopback-only local daemon (`127.0.0.1`). No screen capture, no keystroke spying, no mandatory account wall.</p>
+    </div>
+    <div class="card">
+      <h3>Survives sleep &amp; AirPods swaps</h3>
+      <p>Automatically recovers CoreAudio input routes and global hotkeys after Mac sleep or switching between Bluetooth and virtual mics.</p>
+    </div>
+    <div class="card">
+      <h3>Zero-loss history &amp; replay</h3>
+      <p>Every recording is saved locally as WAV + text so even if you hit Esc or switch windows, you never lose a thought.</p>
+    </div>
+  </div>
+
+  <div class="compare">
+    <h2>Why people switch from $15/mo cloud dictation</h2>
+    <table>
+      <thead>
+        <tr><th>What matters daily</th><th>Cloud Dictation ($144–$180/yr)</th><th>Cadence ($10 Lifetime)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Price</td><td>$12–$15 every month forever</td><td><strong>$10 once, lifetime license</strong></td></tr>
+        <tr><td>Privacy</td><td>Uploads audio &amp; context to cloud</td><td><strong>100% local Apple Silicon MLX</strong></td></tr>
+        <tr><td>Reliability</td><td>Server outages &amp; queue delays</td><td><strong>793 ms median offline</strong></td></tr>
+        <tr><td>Clipboard</td><td>Often clobbers copied items</td><td><strong>AX direct insert + full UTI restore</strong></td></tr>
+        <tr><td>Footprint</td><td>Heavy Electron wrapper</td><td><strong>~280 KB signed native Swift app</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="price-box">
+    <div>
+      <h2>$10 once. Yours forever.</h2>
+      <p>Includes signed Developer ID macOS releases, lifetime updates, offline license key, and priority support — while keeping the core open source under MIT.</p>
+    </div>
+    <a id="buy-cta-bottom" class="btn light" href="https://github.com/lekt9/cadence/releases/latest">Buy Lifetime — $10</a>
+  </div>
+
+  <footer>
+    <span>Built for Apple Silicon Macs · 100% private by architecture</span>
+    <span>
+      <a href="https://github.com/lekt9/cadence">GitHub</a> ·
+      <a href="https://github.com/lekt9/cadence/releases/latest">Releases</a> ·
+      <a href="WISPR_FLOW_ANALYSIS.md">Problem Research</a>
+    </span>
+  </footer>
+</div>
+<script>
+// Propagate UTM & ref attribution parameters onto Stripe checkout links automatically
+(function() {
+  const STRIPE_LINK = ""; // Populated automatically once Stripe Payment Link is bound
+  if (!STRIPE_LINK) return;
+  const qs = window.location.search || "";
+  const url = STRIPE_LINK + (qs ? (STRIPE_LINK.includes("?") ? "&" + qs.slice(1) : qs) : "");
+  ["buy-cta-top", "buy-cta-bottom"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.href = url;
+  });
+})();
+</script>
+</body>
+</html>

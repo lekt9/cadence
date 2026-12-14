@@ -55,21 +55,6 @@ final class OverlayWindowController {
     }
 }
 
-struct VisualEffectCapsuleBackdrop: NSViewRepresentable {
-    func makeNSView(context: Context) -> NSVisualEffectView {
-        let v = NSVisualEffectView()
-        v.material = .popover
-        v.blendingMode = .behindWindow
-        v.state = .active
-        v.wantsLayer = true
-        v.layer?.cornerRadius = 19
-        v.layer?.masksToBounds = true
-        return v
-    }
-
-    func updateNSView(_ nsView: NSVisualEffectView, context: Context) {}
-}
-
 struct PillWaveformCapsule: View {
     let levels: [Float]
     let isProcessing: Bool
@@ -149,20 +134,20 @@ struct OverlayPillView: View {
             case .processing:
                 PillWaveformCapsule(levels: appState.waveformLevels, isProcessing: true)
             case let .notice(message, isError):
-                HStack(spacing: 8) {
-                    Image(systemName: isError ? "exclamationmark.circle.fill" : "checkmark.circle.fill")
-                        .font(.system(size: 13))
-                        .foregroundStyle(isError ? Color.orange : Color.secondary)
-                    Text(message)
-                        .font(.system(size: 12, weight: .medium))
-                        .foregroundStyle(.primary)
-                        .lineLimit(1)
-                }
-                .padding(.horizontal, 14)
+                Image(systemName: isError ? "exclamationmark.triangle.fill" : "checkmark.circle.fill")
+                    .font(.system(size: 14, weight: .medium))
+                    .foregroundStyle(isError ? Color.orange : Color.primary.opacity(0.82))
+                    .accessibilityLabel(message)
+                .padding(.horizontal, 16)
                 .padding(.vertical, 8)
                 .background(
                     Capsule()
                         .fill(.ultraThinMaterial)
+                )
+                .overlay(
+                    Capsule()
+                        .strokeBorder(Color.white.opacity(0.5), lineWidth: 0.75)
+                        .padding(0.75)
                 )
                 .overlay(
                     Capsule()

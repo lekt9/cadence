@@ -66,3 +66,30 @@
 
 --- STDERR ---
 /Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T06:54:30Z build_sha=6707c7fd-42b9c7afb7 rc=0 (28.52s) ===
+==> Building Cadence native Swift binary (build_sha=6707c7fd-42b9c7afb7)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=6707c7fd-42b9c7afb7)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 14:54 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T07:35:56Z build_sha=6707c7fd-a9c382ee9f rc=0 (312.22s) ===
+==> Building Cadence native Swift binary (build_sha=6707c7fd-a9c382ee9f)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=6707c7fd-a9c382ee9f)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 15:35 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T08:24:47Z build_sha=6707c7fd-3c8eff5afb rc=0 (16.68s) ===
+==> Building Cadence native Swift binary (build_sha=6707c7fd-3c8eff5afb)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=6707c7fd-3c8eff5afb)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 16:24 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature

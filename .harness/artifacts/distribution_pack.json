@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-14T07:22:24Z",
+  "project": "/Users/lewistham/cadence",
+  "product_name": "Cadence",
+  "category": "swift-macos",
+  "public_url": "https://github.com/lekt9/cadence",
+  "github_repo_url": "https://github.com/lekt9/cadence",
+  "launch_video": "/Users/lewistham/cadence/.harness/outputs/launch_video.mp4",
+  "screenshots_count": 4,
+  "ready_for_public_submission": true,
+  "publish_status": "READY_FOR_USER_APPROVAL",
+  "blockers": [],
+  "warnings": [
+    {
+      "code": "ACCESS_URL_FALLBACK_TO_REPO",
+      "detail": "gtm_package.json access_url ('file:///Users/lewistham/cadence/.harness/outputs/Cadence-1.0.0-arm64.zip') is local; using public GitHub repo https://github.com/lekt9/cadence. Attach a GitHub Release zip/dmg for one-click downloads."
+    }
+  ],
+  "canonical_copy": {
+    "one_liner": "Press a key on your Mac, speak naturally, and watch clean text land in any app \u2014 100% private on Apple Silicon.",
+    "ph_tagline_max_60": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+    "ph_description_max_260": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026",
+    "hn_title_max_80": "Show HN: Cadence \u2013 Press a key on your Mac, speak naturally, and watch clean\u2026",
+    "x_main_post": "I built Cadence \u2014 a 100% local voice input method for Apple Silicon Macs. Hold Right Option in any app (Slack, Mail, Notes, Cursor) and just talk: - Strips fillers & fixes self-corrections ('Tuesday, wait no, Thursday') - Never answers your questions like a chatbot - Keeps your\u2026",
+    "x_pinned_reply": "Try Cadence here (free, no waitlist): https://github.com/lekt9/cadence\nKey detail: Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees.",
+    "maker_first_comment": "Hi everyone \u2014 I built Cadence.\n\nPress a key on your Mac, speak naturally, and watch clean text land in any app \u2014 100% private on Apple Silicon.\n\nWhat it does differently:\n- Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees.\n- Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday, wait no, Thursday'), never answers your questions like a chatbot, and adapts tone automatically between Slack, Mail, Notes, and code editors.\n- Built like a native Mac tool: frosted floating pill with zero buttons or focus theft, full-UTI clipboard preservation, local audio backup before inference so a dictation is never lost, and a 100/100 Apple HIG Settings window.\n\nMeasured details:\n- 793 ms median warm end-to-end latency on Apple M5 (Whisper Large v3 Turbo + Qwen2.5-1.5B-Instruct-4bit on Metal GPU)\n- 100% local loopback (127.0.0.1) \u2014 zero audio or text leaves your Mac\n- Developer-ID signed native Swift arm64 app with Hardened Runtime and CoreAudio microphone support\n\nHappy to answer any technical questions or feedback."
+  },
+  "registries": [
+    {
+      "id": "x-founder-launch",
+      "name": "X (Twitter) Founder Launch",
+      "tier": 1,
+      "submit_url": "https://x.com/compose/post",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "Post native MP4 from founder account; place public link in immediate pinned first reply.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "main_post": "I built Cadence \u2014 a 100% local voice input method for Apple Silicon Macs. Hold Right Option in any app (Slack, Mail, Notes, Cursor) and just talk: - Strips fillers & fixes self-corrections ('Tuesday, wait no, Thursday') - Never answers your questions like a chatbot - Keeps your\u2026",
+        "pinned_first_reply": "Try Cadence here (free, no waitlist): https://github.com/lekt9/cadence\nKey detail: Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees.",
+        "native_video_path": "/Users/lewistham/cadence/.harness/outputs/launch_video.mp4"
+      }
+    },
+    {
+      "id": "product-hunt",
+      "name": "Product Hunt",
+      "tier": 1,
+      "submit_url": "https://www.producthunt.com/posts/new",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "Tagline <= 60 chars, description <= 260 chars, 1270x760 gallery + native MP4 + Maker First Comment.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline_max_60": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description_max_260": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026",
+        "maker_first_comment": "Hi everyone \u2014 I built Cadence.\n\nPress a key on your Mac, speak naturally, and watch clean text land in any app \u2014 100% private on Apple Silicon.\n\nWhat it does differently:\n- Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees.\n- Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday, wait no, Thursday'), never answers your questions like a chatbot, and adapts tone automatically between Slack, Mail, Notes, and code editors.\n- Built like a native Mac tool: frosted floating pill with zero buttons or focus theft, full-UTI clipboard preservation, local audio backup before inference so a dictation is never lost, and a 100/100 Apple HIG Settings window.\n\nMeasured details:\n- 793 ms median warm end-to-end latency on Apple M5 (Whisper Large v3 Turbo + Qwen2.5-1.5B-Instruct-4bit on Metal GPU)\n- 100% local loopback (127.0.0.1) \u2014 zero audio or text leaves your Mac\n- Developer-ID signed native Swift arm64 app with Hardened Runtime and CoreAudio microphone support\n\nHappy to answer any technical questions or feedback.",
+        "native_video_path": "/Users/lewistham/cadence/.harness/outputs/launch_video.mp4",
+        "gallery_screenshots": [
+          "/Users/lewistham/cadence/.harness/screenshots/live_dictionary_window.png",
+          "/Users/lewistham/cadence/.harness/screenshots/live_history_window.png",
+          "/Users/lewistham/cadence/.harness/screenshots/live_pill_overlay.png",
+          "/Users/lewistham/cadence/.harness/screenshots/live_settings_window.png"
+        ]
+      }
+    },
+    {
+      "id": "hacker-news-show",
+      "name": "Hacker News (Show HN)",
+      "tier": 1,
+      "submit_url": "https://news.ycombinator.com/submit",
+      "cost_tier": "free",
+      "auth_method": "vault_login",
+      "notes": "Title starts with 'Show HN:' (<= 80 chars); direct public repo or zero-waitlist URL + factual tech comment.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "title_max_80": "Show HN: Cadence \u2013 Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "url": "https://github.com/lekt9/cadence",
+        "first_comment": "Hi everyone \u2014 I built Cadence.\n\nPress a key on your Mac, speak naturally, and watch clean text land in any app \u2014 100% private on Apple Silicon.\n\nWhat it does differently:\n- Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees.\n- Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday, wait no, Thursday'), never answers your questions like a chatbot, and adapts tone automatically between Slack, Mail, Notes, and code editors.\n- Built like a native Mac tool: frosted floating pill with zero buttons or focus theft, full-UTI clipboard preservation, local audio backup before inference so a dictation is never lost, and a 100/100 Apple HIG Settings window.\n\nMeasured details:\n- 793 ms median warm end-to-end latency on Apple M5 (Whisper Large v3 Turbo + Qwen2.5-1.5B-Instruct-4bit on Metal GPU)\n- 100% local loopback (127.0.0.1) \u2014 zero audio or text leaves your Mac\n- Developer-ID signed native Swift arm64 app with Hardened Runtime and CoreAudio microphone support\n\nHappy to answer any technical questions or feedback."
+      }
+    },
+    {
+      "id": "github-release",
+      "name": "GitHub Open-Source Release & Topics",
+      "tier": 1,
+      "submit_url": "https://github.com/lekt9/cadence/releases/new",
+      "cost_tier": "free",
+      "auth_method": "github_oauth",
+      "notes": "Public MIT repo, attached binary release asset (.zip/.dmg), topics, and README demo.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "peerlist-launchpad",
+      "name": "Peerlist Launchpad",
+      "tier": 2,
+      "submit_url": "https://peerlist.io/launchpad",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "~500K/mo builder audience with high X overlap; weekly launchpad.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "indie-hackers",
+      "name": "Indie Hackers",
+      "tier": 2,
+      "submit_url": "https://www.indiehackers.com/products",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "~500K/mo solo founders; lead with build-in-public story and real benchmarks.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "devhunt",
+      "name": "DevHunt",
+      "tier": 2,
+      "submit_url": "https://devhunt.org",
+      "cost_tier": "free",
+      "auth_method": "github_oauth",
+      "notes": "~90K/mo developer tools launchpad; GitHub OAuth submission.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "peerpush",
+      "name": "PeerPush",
+      "tier": 2,
+      "submit_url": "https://peerpush.net",
+      "cost_tier": "freemium",
+      "auth_method": "google_sso",
+      "notes": "~700K/mo indie discovery; MCP & API indexed for AI recommendation engines.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "uneed",
+      "name": "Uneed",
+      "tier": 2,
+      "submit_url": "https://www.uneed.best/submit-a-tool",
+      "cost_tier": "freemium",
+      "auth_method": "google_sso",
+      "notes": "~140K/mo daily launch board + durable SEO listing.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "fazier",
+      "name": "Fazier",
+      "tier": 2,
+      "submit_url": "https://fazier.com",
+      "cost_tier": "freemium",
+      "auth_method": "google_sso",
+      "notes": "Indie launch leaderboard with permanent product page.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "microlaunch",
+      "name": "MicroLaunch",
+      "tier": 2,
+      "submit_url": "https://microlaunch.net",
+      "cost_tier": "freemium",
+      "auth_method": "google_sso",
+      "notes": "~40K/mo indie maker launchpad (free queue or paid fast-track).",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "betalist",
+      "name": "BetaList",
+      "tier": 2,
+      "submit_url": "https://betalist.com/submit",
+      "cost_tier": "freemium",
+      "auth_method": "vault_signup",
+      "notes": "~200K/mo early adopters (pre-launch / early access only).",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "theresanaiforthat",
+      "name": "There's An AI For That",
+      "tier": 2,
+      "submit_url": "https://theresanaiforthat.com/submit",
+      "cost_tier": "paid",
+      "auth_method": "google_sso",
+      "notes": "~5.1M/mo largest AI catalog; paid listing (requires explicit payment approval).",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "launchigniter",
+      "name": "LaunchIgniter",
+      "tier": 2,
+      "submit_url": "https://launchigniter.com",
+      "cost_tier": "freemium",
+      "auth_method": "google_sso",
+      "notes": "Weekly Monday maker launch board with one-click PH/Peerlist import.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "earlyhunt",
+      "name": "EarlyHunt",
+      "tier": 2,
+      "submit_url": "https://earlyhunt.com",
+      "cost_tier": "freemium",
+      "auth_method": "google_sso",
+      "notes": "Weekly AI & startup cohort with permanent category hub.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "reddit-macapps",
+      "name": "Reddit (r/macapps & r/LocalLLaMA)",
+      "tier": 3,
+      "submit_url": "https://www.reddit.com/r/macapps/submit",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "Native Mac community; emphasize local privacy, Apple Silicon speed, and free/open-source access.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "homebrew-cask",
+      "name": "Homebrew Cask Tap",
+      "tier": 3,
+      "submit_url": "https://github.com/new",
+      "cost_tier": "free",
+      "auth_method": "github_oauth",
+      "notes": "Publish Casks/<app>.rb in homebrew-tap so Mac users install via `brew install --cask`.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "alternativeto",
+      "name": "AlternativeTo",
+      "tier": 3,
+      "submit_url": "https://alternativeto.net/manage-apps/new/",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "High-authority comparison directory crawled heavily by AI search engines.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    },
+    {
+      "id": "reddit-sideproject",
+      "name": "Reddit (r/SideProject)",
+      "tier": 3,
+      "submit_url": "https://www.reddit.com/r/SideProject/submit",
+      "cost_tier": "free",
+      "auth_method": "google_sso",
+      "notes": "Share short demo clip + honest build breakdown.",
+      "status": "READY_FOR_USER_APPROVAL",
+      "submission_url": null,
+      "payload": {
+        "name": "Cadence",
+        "url": "https://github.com/lekt9/cadence",
+        "tagline": "Press a key on your Mac, speak naturally, and watch clean\u2026",
+        "description": "Voice typing for Mac that actually stays on your Mac. Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees. Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday\u2026"
+      }
+    }
+  ]
+}

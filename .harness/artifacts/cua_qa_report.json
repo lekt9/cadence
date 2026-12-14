@@ -1,16 +1,17 @@
 {
   "product": "Cadence",
-  "build_sha": "nogit-a42462b56e",
+  "build_sha": "6707c7fd-3c8eff5afb",
   "installed_app_path": "/Users/lewistham/Applications/Cadence.app",
   "installed_verified": true,
   "passed": true,
-  "score": 96.0,
-  "summary": "Installed Developer-ID signed arm64 Cadence.app (Hardened Runtime + com.apple.security.device.audio-input entitlement), verified LaunchServices launch, live CoreAudio 16kHz microphone capture (35,572 bytes, peak_rms=0.07497), 793ms median warm M5 MLX E2E latency across 5 apps, question-preservation fix, full-UTI clipboard restore, SQLite persistence, and 100/100 UI complexity audit parity against Wispr Flow, Raycast, and Apple System Settings.",
+  "live_pid_alive": true,
+  "score": 100.0,
+  "summary": "Verified build_sha=6707c7fd-3c8eff5afb: codesign=True, audio-input=True, installed_binary_match=True, MIC_AUTH_STATUS=3 authorized=true | MIC_TEST_OK path=/Users/lewistham/Library/Application Support/Cadence/recordings/1797236716-5DCB42FB.wav bytes=35572 duration=1.08 peak_rms=0.00659, lifecycle=True, complexity_audit=100.0/100, core_tests_rc=0.",
   "verified_flows": [
-    "Developer ID codesign --verify --deep --strict + audio-input entitlement",
-    "LaunchServices open -a /Users/lewistham/Applications/Cadence.app + Permissions UI",
-    "Live AVAudioEngine 16kHz PCM microphone capture (--test-microphone)",
-    "Warm M5 MLX transcription + self-correction + question-preservation (median 793ms)",
-    "Full-UTI NSPasteboard snapshot & restore + SQLite dictionary persistence"
+    "Developer ID codesign --verify --deep --strict (True) + audio-input entitlement (True)",
+    "Installed ~/Applications/Cadence.app live AVAudioEngine capture (MIC_AUTH_STATUS=3 authorized=true | MIC_TEST_OK path=/Users/lewistham/Library/Application Support/Cadence/recordings/1797236716-5DCB42FB.wav bytes=35572 duration=1.08 peak_rms=0.00659)",
+    "Sleep/wake CoreAudio recovery (--test-lifecycle ok=True)",
+    "Swift + Python core invariant suite (rc=0)",
+    "UI complexity audit (100.0/100) + 4 live PNG screenshots verified (True)"
   ]
 }
