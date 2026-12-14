@@ -1,0 +1,75 @@
+{
+  "hardware": "Apple M5 (16 GB unified memory, macOS 26.3.1)",
+  "asr_model": "mlx-community/whisper-large-v3-turbo",
+  "polish_model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "runs": 5,
+  "median_asr_ms": 623,
+  "median_polish_ms": 0,
+  "median_e2e_ms": 793,
+  "p95_e2e_ms": 2218,
+  "cases": [
+    {
+      "case": "notes_self_correct",
+      "app": "Notes",
+      "input": "Uh let's move the design review to Tuesday, wait no, make that Thursday at 2 PM.",
+      "raw_text": "Ah let's move the design review to Tuesday. Wait no, make that Thursday at 2pm.",
+      "final_text": "Let's move the design review to Thursday at 2pm.",
+      "profile_id": "notes",
+      "asr_ms": 1362,
+      "polish_ms": 823,
+      "total_ms": 2218,
+      "wall_ms": 2333.0
+    },
+    {
+      "case": "slack_casual",
+      "app": "Slack",
+      "input": "Hey team, shipping the updated build in ten minutes.",
+      "raw_text": "Hey team, shipping the updated build in 10 minutes.",
+      "final_text": "Hey team, shipping the updated build in 10 minutes.",
+      "profile_id": "chat",
+      "asr_ms": 770,
+      "polish_ms": 0,
+      "total_ms": 793,
+      "wall_ms": 802.7
+    },
+    {
+      "case": "mail_polite",
+      "app": "Mail",
+      "input": "Hi Sarah, thanks for sending over the Q3 numbers, I'll review them tonight.",
+      "raw_text": "Hi Sarah, thanks for sending over the Q3 numbers, I'll review them tonight.",
+      "final_text": "Hi Sarah, thanks for sending over the Q3 numbers, I'll review them tonight.",
+      "profile_id": "email",
+      "asr_ms": 623,
+      "polish_ms": 0,
+      "total_ms": 625,
+      "wall_ms": 630.3
+    },
+    {
+      "case": "code_technical",
+      "app": "Cursor",
+      "input": "Let's refactor the AVAudioEngine tap to run on a dedicated serial queue.",
+      "raw_text": "Let's refactor the AV Audio Engine tap to run on a dedicated serial cue.",
+      "final_text": "Let's refactor the AV Audio Engine tap to run on a dedicated serial cue.",
+      "profile_id": "code",
+      "asr_ms": 568,
+      "polish_ms": 0,
+      "total_ms": 589,
+      "wall_ms": 593.6
+    },
+    {
+      "case": "question_no_chatbot",
+      "app": "Slack",
+      "input": "Wait, should we switch the default shortcut to Right Option before release?",
+      "raw_text": "Wait, should we switch the default shortcut to write option before release?",
+      "final_text": "Wait, should we switch the default shortcut to write option before release?",
+      "profile_id": "chat",
+      "asr_ms": 610,
+      "polish_ms": 603,
+      "total_ms": 1216,
+      "wall_ms": 1226.3
+    }
+  ],
+  "all_non_empty": true,
+  "question_preserved": true,
+  "self_correction_resolved": true
+}

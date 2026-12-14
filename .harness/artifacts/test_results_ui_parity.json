@@ -1,0 +1,25 @@
+{
+  "layer": "ui_parity",
+  "build_sha": "nogit-a42462b56e",
+  "complexity_audit_score": 100.0,
+  "references_inspected": ".harness/baseline/flagship_references.json",
+  "screenshots_verified": [
+    ".harness/screenshots/live_pill_overlay.png",
+    ".harness/screenshots/live_settings_window.png",
+    ".harness/screenshots/live_history_window.png",
+    ".harness/screenshots/live_dictionary_window.png"
+  ],
+  "side_by_side_critique": {
+    "pill_overlay_vs_wispr_and_raycast": "Native .ultraThinMaterial Capsule() with dual optical hairline matches Raycast's crisp depth and beats Wispr Flow's busier HUD by shipping 0 buttons and 0 text inside the floating pill, with cubic-bezier(0.23,1,0.32,1) non-focus-stealing scale(0.96) motion.",
+    "settings_vs_apple_hig": "Native macOS light #windowBackgroundColor chrome, 3-item segmented control (History / Dictionary / Settings), grouped Form rows with conditional Permissions section only when missing, 5 calm plain-English controls, zero jargon.",
+    "history_and_dictionary": "Tabular-nums timestamps via monospacedDigit(), calm hover Copy button, bordered text fields in Dictionary, clean footer ('Private on this Mac')."
+  },
+  "cases": {
+    "TC-UI-001-pill-zero-buttons-zero-text": "PASS",
+    "TC-UI-002-history-shows-clean-text": "PASS",
+    "TC-UI-003-settings-style-selector-plain-copy": "PASS",
+    "TC-UI-004-copy-last-dictation-action": "PASS",
+    "TC-UI-005-dictionary-view-minimal-controls": "PASS",
+    "TC-UI-006-complexity-audit-zero-jargon-score-gte-85": "PASS"
+  }
+}

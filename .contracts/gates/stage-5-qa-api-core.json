@@ -1,0 +1,25 @@
+{
+  "claim": "Formal state spec (Vibestack pnpm check when configured), Swift core unit/engine tests, and latency benchmarks pass",
+  "execution_host": "local",
+  "inputs": [
+    "Sources/**/*.swift",
+    "Tests/**/*.swift",
+    "spec/**/*.md"
+  ],
+  "layer": "api-core",
+  "name": "stage-5-qa-api-core",
+  "require_fresh_build": true,
+  "requires": [
+    "stage-4-build-hotswap"
+  ],
+  "skill_binding": true,
+  "stage": 5,
+  "test": [
+    "bash",
+    ".harness/checks/qa_api_core.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/qa_api_core.sh",
+    ".contracts/gates/stage-5-qa-api-core.json"
+  ]
+}

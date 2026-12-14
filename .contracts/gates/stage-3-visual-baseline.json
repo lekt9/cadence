@@ -1,0 +1,22 @@
+{
+  "claim": "Frozen target UI mockups exist in .harness/baseline/ before UI code is written",
+  "execution_host": "cloud",
+  "inputs": [
+    ".harness/baseline/*.png"
+  ],
+  "name": "stage-3-visual-baseline",
+  "output": ".harness/baseline",
+  "requires": [
+    "stage-2-research-bakeoff"
+  ],
+  "skill_binding": true,
+  "stage": 3,
+  "test": [
+    "python3",
+    "-c",
+    "import pathlib, sys; imgs = list(pathlib.Path('.harness/baseline').glob('*.png')); sys.exit(0 if len(imgs) >= 1 else 1)"
+  ],
+  "verifier_inputs": [
+    ".contracts/gates/stage-3-visual-baseline.json"
+  ]
+}

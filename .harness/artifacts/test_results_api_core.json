@@ -1,0 +1,26 @@
+{
+  "layer": "api_core",
+  "build_sha": "nogit-a42462b56e",
+  "hardware": "Apple M5 (16 GB unified memory, macOS 26.3.1)",
+  "evidence": {
+    "swift_unit_tests": "scripts/run_core_tests.sh (TC-API-001, TC-API-002, TC-API-005, TC-API-007)",
+    "python_unit_tests": "daemon/tests/test_pipeline.py::run_unit_tests",
+    "benchmark_log": ".harness/logs/benchmarks.json",
+    "median_e2e_ms": 793,
+    "median_asr_ms": 623,
+    "question_preserved": true,
+    "self_correction_resolved": true
+  },
+  "cases": {
+    "TC-API-001-state-machine-transitions": "PASS",
+    "TC-API-002-cancel-preserves-state": "PASS",
+    "TC-API-003-mlx-self-correction-and-fillers": "PASS",
+    "TC-API-004-no-prompt-leak-or-chatbot-reply": "PASS",
+    "TC-API-005-app-profile-routing": "PASS",
+    "TC-API-006-code-identifier-preservation": "PASS",
+    "TC-API-007-clipboard-snapshot-and-restore-unit": "PASS",
+    "TC-API-008-custom-dictionary-and-snippet-expansion": "PASS",
+    "TC-API-009-end-to-end-latency-benchmark-under-1s": "PASS",
+    "TC-API-010-audio-saved-before-inference-retry": "PASS"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "harness_version": "0.3.1",
+  "product": "Cadence",
+  "inspected_at": "2026-12-14T13:53:30+08:00",
+  "references": [
+    {
+      "name": "Apple macOS System Settings (Keyboard -> Dictation)",
+      "category": "Native OS Utility Settings",
+      "local_path": ".harness/baseline/refs/ref3_apple_settings.png",
+      "source_url": "https://files.manuscdn.com/search-media/310519664149661199/hRykt1JNhJLbkONf5zWy8g/MhWbkToJ97Htm5GkCMuGkJ.png",
+      "visually_inspected": true,
+      "what_we_adopted": [
+        "Multi-surface depth: distinct outer chrome ground separated from elevated rounded inset grouped rows with crisp 1px hairlines",
+        "Key-value row rhythm (Shortcut, Microphone source, Language, Toggle) with zero engineering jargon",
+        "Native macOS system accent highlight on active controls and tabular numeric alignment"
+      ],
+      "what_we_rejected": [
+        "Deep nested sidebar navigation (Cadence caps total window navigation to a 3-item segmented control)"
+      ]
+    },
+    {
+      "name": "Wispr Flow macOS Desktop",
+      "category": "Desktop Voice Input Leader",
+      "local_path": ".harness/baseline/refs/ref1_wispr.png",
+      "source_url": "https://files.manuscdn.com/search-media/310519664149661199/hRykt1JNhJLbkONf5zWy8g/YU4EP3Fmw8rFxd3ot22TZc.png",
+      "visually_inspected": true,
+      "what_we_adopted": [
+        "Calm light-surface restraint, quiet waveform mark, high-contrast legibility without purple gradients or AI neon clichés"
+      ],
+      "what_we_rejected": [
+        "14-icon sidebar rail, gamified streaks, leaderboards, and usage analytics cards (eliminated via Taste Principle T-002 subtraction pass)"
+      ]
+    },
+    {
+      "name": "Raycast macOS Native Utility",
+      "category": "Native macOS Keyboard-First Utility",
+      "local_path": ".harness/baseline/refs/ref2_raycast.jpg",
+      "source_url": "https://files.manuscdn.com/search-media/310519664149661199/hRykt1JNhJLbkONf5zWy8g/cAegFyu3YZJRYrnYFaVH2H.jpg",
+      "visually_inspected": true,
+      "what_we_adopted": [
+        "Razor-sharp 1px capsule border depth, instant keyboard-triggered appearance, crisp ease-out GPU-only opacity/scale transitions"
+      ],
+      "what_we_rejected": [
+        "Dense developer key-value tables and command-line syntax exposed in primary consumer views"
+      ]
+    }
+  ],
+  "craft_tokens": {
+    "surface_hierarchy": {
+      "window_ground": "NSColor.underPageBackgroundColor",
+      "elevated_group": "NSColor.controlBackgroundColor",
+      "pill_vibrancy": "NSVisualEffectView(.popover) clipped to Capsule with dual optical hairline (inner white 0.45 + outer black 0.12)",
+      "hairline": "0.8pt subtle separator"
+    },
+    "typography": {
+      "family": "San Francisco (native Apple HIG)",
+      "numeric_alignment": "monospacedDigit() (tabular-nums) on timestamps and durations",
+      "display_tracking": "-0.02em on section headings"
+    },
+    "motion": {
+      "ease_out": "cubic-bezier(0.23, 1, 0.32, 1) (160ms)",
+      "entrance": "scale(0.96) + opacity(0) -> scale(1.0) + opacity(1), never scale(0)",
+      "reduced_motion": "Respects accessibilityReduceMotion; instant keyboard hotkey trigger"
+    },
+    "signature_move": "Ultra-quiet non-activating frosted pill with zero buttons and zero text while listening — pure coral pulse dot + 7 reactive CoreAudio bars that never steal focus from the user's active app"
+  }
+}

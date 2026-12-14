@@ -1,0 +1,22 @@
+{
+  "claim": "Product stories, scope cap (<=3 primary surfaces), Quint invariants, and BDD use-case behavioral test matrix covering every layer exist in spec/index.md and .harness/test_matrix.json",
+  "execution_host": "cloud",
+  "inputs": [
+    "spec/index.md",
+    ".harness/test_matrix.json",
+    ".harness/goal.json"
+  ],
+  "name": "stage-1-contract-spec",
+  "output": "spec/index.md",
+  "requires": [],
+  "skill_binding": true,
+  "stage": 1,
+  "test": [
+    "bash",
+    ".harness/checks/stage_1_contract_spec.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/stage_1_contract_spec.sh",
+    ".contracts/gates/stage-1-contract-spec.json"
+  ]
+}

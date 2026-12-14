@@ -1,0 +1,26 @@
+{
+  "calibration": ".contracts/calibration/taste_cases.jsonl",
+  "claim": "Fresh CUA evaluator installs and exercises the real app end-to-end as a layman user and scores >= 85",
+  "execution_host": "local",
+  "inputs": [
+    ".harness/artifacts/cua_qa_report.json",
+    ".harness/logs/app.log"
+  ],
+  "layer": "cua-installed",
+  "name": "stage-5-qa-cua-installed",
+  "require_fresh_build": true,
+  "requires": [
+    "stage-5-qa-desktop-os"
+  ],
+  "score_threshold": 85.0,
+  "skill_binding": true,
+  "stage": 5,
+  "test": [
+    "bash",
+    ".harness/checks/qa_cua_installed.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/qa_cua_installed.sh",
+    ".contracts/gates/stage-5-qa-cua-installed.json"
+  ]
+}

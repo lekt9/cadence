@@ -1,0 +1,84 @@
+{
+  "product": "Cadence",
+  "target": "swift-macos",
+  "use_cases": [
+    {
+      "id": "UC-001",
+      "use_case": "Hold-to-talk and hands-free dictation state machine",
+      "given": "Cadence is running quietly in the macOS menu bar in the Idle state",
+      "when": "The user holds the global dictation key (or double-taps for hands-free), speaks naturally, and releases",
+      "then": "Cadence transitions Idle -> Recording -> Processing -> Inserting -> Idle cleanly and cancels on Escape without mutating the clipboard",
+      "layers": {
+        "api_core": ["TC-API-001-state-machine-transitions", "TC-API-002-cancel-preserves-state"],
+        "ui_parity": ["TC-UI-001-pill-zero-buttons-zero-text"],
+        "desktop_os": ["TC-OS-001-hotkey-registration-and-boot-sha"],
+        "cua_installed": ["TC-CUA-001-launch-installed-app-and-dictate-flow"]
+      }
+    },
+    {
+      "id": "UC-002",
+      "use_case": "Filler removal, spoken self-correction, and meaning preservation",
+      "given": "The user speaks hesitantly with filler words and mid-sentence corrections like 'Tuesday, actually make that Thursday'",
+      "when": "Cadence transcribes and cleans the utterance locally on Apple Silicon MLX",
+      "then": "Fillers are stripped, only the corrected intent ('Thursday') remains, and questions are formatted as written text rather than answered like a chatbot",
+      "layers": {
+        "api_core": ["TC-API-003-mlx-self-correction-and-fillers", "TC-API-004-no-prompt-leak-or-chatbot-reply"],
+        "ui_parity": ["TC-UI-002-history-shows-clean-text"],
+        "desktop_os": ["TC-OS-002-local-loopback-daemon-health"],
+        "cua_installed": ["TC-CUA-002-verify-clean-text-insertion-in-target-app"]
+      }
+    },
+    {
+      "id": "UC-003",
+      "use_case": "Context-aware formatting across desktop applications",
+      "given": "The user switches between Slack, Mail, Notes, and a code editor (Cursor / VS Code / Terminal)",
+      "when": "The user dictates into each application",
+      "then": "Cadence detects the frontmost app bundle ID and applies appropriate tone and structure (casual chat, structured email, clean prose, or preserved camelCase/snake_case code)",
+      "layers": {
+        "api_core": ["TC-API-005-app-profile-routing", "TC-API-006-code-identifier-preservation"],
+        "ui_parity": ["TC-UI-003-settings-style-selector-plain-copy"],
+        "desktop_os": ["TC-OS-003-frontmost-app-detection-non-focus-steal"],
+        "cua_installed": ["TC-CUA-003-switch-app-and-verify-context-aware-output"]
+      }
+    },
+    {
+      "id": "UC-004",
+      "use_case": "Non-destructive universal text insertion with full-UTI clipboard restore",
+      "given": "The user already has rich content (text, RTF, or image data) on the macOS clipboard",
+      "when": "Cadence inserts dictated text into an active text field via Tier-1 Accessibility or Tier-2 paste fallback",
+      "then": "The dictated text appears at the cursor and the user's prior clipboard items and UTIs are restored intact",
+      "layers": {
+        "api_core": ["TC-API-007-clipboard-snapshot-and-restore-unit"],
+        "ui_parity": ["TC-UI-004-copy-last-dictation-action"],
+        "desktop_os": ["TC-OS-004-nspanel-nonactivating-and-clipboard-restore"],
+        "cua_installed": ["TC-CUA-004-clipboard-preserved-after-insertion"]
+      }
+    },
+    {
+      "id": "UC-005",
+      "use_case": "Personal dictionary and spoken snippets",
+      "given": "The user adds custom spellings (names, acronyms) and spoken shortcuts (e.g., 'my calendar')",
+      "when": "The user speaks those terms or shortcuts during dictation",
+      "then": "Cadence spells custom terms accurately and expands spoken shortcuts automatically",
+      "layers": {
+        "api_core": ["TC-API-008-custom-dictionary-and-snippet-expansion"],
+        "ui_parity": ["TC-UI-005-dictionary-view-minimal-controls"],
+        "desktop_os": ["TC-OS-005-local-sqlite-persistence"],
+        "cua_installed": ["TC-CUA-005-add-dictionary-term-and-verify-persistence"]
+      }
+    },
+    {
+      "id": "UC-006",
+      "use_case": "Zero silent dictation loss and sub-second Apple Silicon latency",
+      "given": "Cadence runs 100% locally on Apple Silicon (M5) with persistent warm MLX models",
+      "when": "The user dictates five consecutive utterances or triggers an error recovery path",
+      "then": "Median warm end-to-end latency stays under 1.0s, raw audio is always saved before inference for retry, and zero bytes leave 127.0.0.1",
+      "layers": {
+        "api_core": ["TC-API-009-end-to-end-latency-benchmark-under-1s", "TC-API-010-audio-saved-before-inference-retry"],
+        "ui_parity": ["TC-UI-006-complexity-audit-zero-jargon-score-gte-85"],
+        "desktop_os": ["TC-OS-006-clean-app-log-zero-crashes-and-clean-quit"],
+        "cua_installed": ["TC-CUA-006-installed-app-clean-quit-no-orphans"]
+      }
+    }
+  ]
+}

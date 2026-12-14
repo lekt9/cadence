@@ -1,0 +1,164 @@
+{
+  "ok": true,
+  "screenshot_count": 4,
+  "video_count": 1,
+  "items": [
+    {
+      "category": "baseline",
+      "kind": "image",
+      "path": "/Users/lewistham/cadence/.harness/baseline/cadence_window.png",
+      "ok": true,
+      "sha256": "12ced3772be169a8233738dacda8ca7788f447ece73329695312cf13ab7e1bad",
+      "format": "png",
+      "width": 2176,
+      "height": 1632,
+      "bytes": 2288897
+    },
+    {
+      "category": "baseline",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/baseline/flagship_references.json",
+      "ok": true,
+      "bytes": 3415
+    },
+    {
+      "category": "baseline",
+      "kind": "image",
+      "path": "/Users/lewistham/cadence/.harness/baseline/pill_overlay.png",
+      "ok": true,
+      "sha256": "946bec639d38c1eb113fe8e5c56b402dfd674e8ccf7d378321e7c814cef78a35",
+      "format": "png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2958610
+    },
+    {
+      "category": "screenshot",
+      "kind": "image",
+      "path": "/Users/lewistham/cadence/.harness/screenshots/live_dictionary_window.png",
+      "ok": true,
+      "sha256": "033f272c4b93bcb83fbe06fb428f463d1d0ecc0db84e09f65b4dd34daf763f78",
+      "format": "png",
+      "width": 1080,
+      "height": 904,
+      "bytes": 62137
+    },
+    {
+      "category": "screenshot",
+      "kind": "image",
+      "path": "/Users/lewistham/cadence/.harness/screenshots/live_history_window.png",
+      "ok": true,
+      "sha256": "7d773f6593839acda1ddd8568b366c05f9b168cce05a6d24f761dbd21ce74d70",
+      "format": "png",
+      "width": 1080,
+      "height": 904,
+      "bytes": 66855
+    },
+    {
+      "category": "screenshot",
+      "kind": "image",
+      "path": "/Users/lewistham/cadence/.harness/screenshots/live_pill_overlay.png",
+      "ok": true,
+      "sha256": "4a41706bab7e99cb48a9015d4bec5db76479acfbd1535b81b22de788a230066e",
+      "format": "png",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 976315
+    },
+    {
+      "category": "screenshot",
+      "kind": "image",
+      "path": "/Users/lewistham/cadence/.harness/screenshots/live_settings_window.png",
+      "ok": true,
+      "sha256": "4bb7f6d2354356099684e6e5e073ba0de3ae7829d681d06a63dd542473701b09",
+      "format": "png",
+      "width": 1080,
+      "height": 904,
+      "bytes": 70140
+    },
+    {
+      "category": "output",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/outputs/Cadence-1.0.0-arm64.zip",
+      "ok": true,
+      "bytes": 293559
+    },
+    {
+      "category": "output",
+      "kind": "video",
+      "path": "/Users/lewistham/cadence/.harness/outputs/launch_video.mp4",
+      "ok": true,
+      "sha256": "458b90f00fdb17ba2dd45630d27b406c9a2bf93fee5660bdcbea98999d95df4f",
+      "format": "mp4",
+      "bytes": 1003367,
+      "duration_s": 15.83,
+      "width": 1280,
+      "height": 720,
+      "codec": "h264"
+    },
+    {
+      "category": "output",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/outputs/messaging.md",
+      "ok": true,
+      "bytes": 1915
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/bakeoff.md",
+      "ok": true,
+      "bytes": 5733
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/cua_qa_report.json",
+      "ok": true,
+      "bytes": 1100
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/gtm_package.json",
+      "ok": true,
+      "bytes": 962
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/messaging.json",
+      "ok": true,
+      "bytes": 2786
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/test_results_api_core.json",
+      "ok": true,
+      "bytes": 1084
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/test_results_cua_installed.json",
+      "ok": true,
+      "bytes": 964
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/test_results_desktop_os.json",
+      "ok": true,
+      "bytes": 1020
+    },
+    {
+      "category": "artifact",
+      "kind": "file",
+      "path": "/Users/lewistham/cadence/.harness/artifacts/test_results_ui_parity.json",
+      "ok": true,
+      "bytes": 1541
+    }
+  ],
+  "failures": []
+}

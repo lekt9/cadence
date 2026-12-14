@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Fresh native Swift build compiles cleanly (with nice -n 10) and hot-swapped process emits matching BOOT build_sha",
+  "code": null,
+  "contract": "stage-4-build-hotswap",
+  "elapsed_s": 0.05,
+  "output_hash": null,
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 4,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "",
+  "ts": "2026-12-14T06:24:31Z"
+}

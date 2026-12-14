@@ -1,0 +1,22 @@
+{
+  "claim": "GitHub ranker, arXiv scan, and Apple Silicon engine bakeoff results are recorded in .harness/artifacts/bakeoff.md",
+  "execution_host": "cloud",
+  "inputs": [
+    ".harness/artifacts/bakeoff.md"
+  ],
+  "name": "stage-2-research-bakeoff",
+  "output": ".harness/artifacts/bakeoff.md",
+  "requires": [
+    "stage-1-contract-spec"
+  ],
+  "skill_binding": true,
+  "stage": 2,
+  "test": [
+    "python3",
+    "-c",
+    "import pathlib, sys; p = pathlib.Path('.harness/artifacts/bakeoff.md'); sys.exit(0 if p.exists() and len(p.read_text().strip()) > 100 else 1)"
+  ],
+  "verifier_inputs": [
+    ".contracts/gates/stage-2-research-bakeoff.json"
+  ]
+}

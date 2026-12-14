@@ -1,0 +1,24 @@
+{
+  "claim": "Fresh native Swift build compiles cleanly (with nice -n 10) and hot-swapped process emits matching BOOT build_sha",
+  "execution_host": "local",
+  "inputs": [
+    "Sources/**/*.swift",
+    "Package.swift",
+    ".harness/run.json"
+  ],
+  "name": "stage-4-build-hotswap",
+  "require_fresh_build": true,
+  "requires": [
+    "stage-3-visual-baseline"
+  ],
+  "skill_binding": true,
+  "stage": 4,
+  "test": [
+    "python3",
+    "-c",
+    "import json, pathlib, sys; s = json.loads(pathlib.Path('.harness/run.json').read_text()); sys.exit(0 if s.get('live_build_sha') and s.get('live_build_sha') == s.get('workspace_build_sha') else 1)"
+  ],
+  "verifier_inputs": [
+    ".contracts/gates/stage-4-build-hotswap.json"
+  ]
+}

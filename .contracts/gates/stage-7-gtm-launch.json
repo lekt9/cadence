@@ -1,0 +1,24 @@
+{
+  "claim": "Audited banger launch video (.harness/outputs/launch_video.mp4), verified user access link/artifact, and X publish pack are ready (or published after user approval)",
+  "execution_host": "cloud",
+  "inputs": [
+    ".harness/artifacts/gtm_package.json",
+    ".harness/outputs/launch_video.mp4"
+  ],
+  "layer": "gtm-launch",
+  "name": "stage-7-gtm-launch",
+  "output": ".harness/artifacts/gtm_package.json",
+  "requires": [
+    "stage-6-messaging"
+  ],
+  "skill_binding": true,
+  "stage": 7,
+  "test": [
+    "bash",
+    ".harness/checks/stage_7_gtm_launch.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/stage_7_gtm_launch.sh",
+    ".contracts/gates/stage-7-gtm-launch.json"
+  ]
+}

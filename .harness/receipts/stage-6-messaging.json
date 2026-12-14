@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Post-QA layman positioning, X launch copy, and video shot-list exist in .harness/artifacts/messaging.json and pass anti-AI-slop audit",
+  "code": null,
+  "contract": "stage-6-messaging",
+  "elapsed_s": 0.05,
+  "output_hash": "ee9e52f0f606165dd301d2eeb5c630216270d210026e173aa110418e38cd65a5",
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 6,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "Stage 6 Messaging gate passed\n",
+  "ts": "2026-12-14T06:24:43Z"
+}

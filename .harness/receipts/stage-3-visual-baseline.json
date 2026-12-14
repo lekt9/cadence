@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Frozen target UI mockups exist in .harness/baseline/ before UI code is written",
+  "code": null,
+  "contract": "stage-3-visual-baseline",
+  "elapsed_s": 0.04,
+  "output_hash": "61b3f48be4c19f5a74c43776ac54ffc4ac8b6dece7e4a67134b687a5cfdc0fd5",
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 3,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "",
+  "ts": "2026-12-14T06:24:31Z"
+}

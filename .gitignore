@@ -1,0 +1,15 @@
+.build/
+DerivedData/
+.venv/
+daemon/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.env
+*.env
+secrets.env
+*.app/
+*.dmg
+*.zip
+.harness/logs/app.log

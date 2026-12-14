@@ -1,0 +1,48 @@
+{"contracts": 10, "event": "init", "project_name": "Cadence", "target": "swift-macos", "ts": "2026-12-14T05:34:09Z"}
+{"event": "gate", "ok": false, "passed": 0, "total": 2, "ts": "2026-12-14T05:36:38Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-3e238c5a26", "ts": "2026-12-14T05:36:38Z"}
+{"event": "pin_skills", "skills": {"SKILL.md": "f5a3223772e9abfced34d5cabf331a1eb0b8c1b7a2fcd3480c514629df8bb3c8", "references/taste-model.md": "84ae86e9d7e43f50183e47c8af757390935e28dc0d87ffc9b8c78b0339ad0969"}, "ts": "2026-12-14T05:36:55Z"}
+{"event": "gate", "ok": false, "passed": 0, "total": 2, "ts": "2026-12-14T05:36:58Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-a9ac5b830e", "ts": "2026-12-14T05:36:58Z"}
+{"count": 17, "event": "pin_verifiers", "ts": "2026-12-14T05:38:32Z"}
+{"event": "gate", "ok": true, "passed": 3, "total": 3, "ts": "2026-12-14T05:38:37Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-6f170a94fd", "ts": "2026-12-14T05:38:37Z"}
+{"build_sha": "nogit-3bce0a4bab", "elapsed_s": 60.9, "event": "build_ok", "ts": "2026-12-14T05:47:51Z"}
+{"build_sha": "nogit-3bce0a4bab", "event": "hotswap", "pid": 13501, "ts": "2026-12-14T05:47:52Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-45569bb4a1", "ts": "2026-12-14T05:47:52Z"}
+{"event": "gate", "ok": true, "passed": 4, "total": 4, "ts": "2026-12-14T05:47:55Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-10e9b76ba8", "ts": "2026-12-14T05:47:55Z"}
+{"build_sha": "nogit-3f5eb90b2e", "elapsed_s": 138.39, "event": "build_ok", "ts": "2026-12-14T05:51:22Z"}
+{"build_sha": "nogit-3f5eb90b2e", "event": "hotswap", "pid": 15052, "ts": "2026-12-14T05:51:27Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-18855f0b58", "ts": "2026-12-14T05:51:27Z"}
+{"build_sha": "nogit-eef7ba78b4", "elapsed_s": 32.09, "event": "build_ok", "ts": "2026-12-14T05:55:44Z"}
+{"build_sha": "nogit-eef7ba78b4", "event": "hotswap", "pid": 17099, "ts": "2026-12-14T05:55:49Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-527762beba", "ts": "2026-12-14T05:55:49Z"}
+{"build_sha": "nogit-faf24f6f7e", "elapsed_s": 22.98, "event": "build_ok", "ts": "2026-12-14T05:58:44Z"}
+{"build_sha": "nogit-faf24f6f7e", "event": "hotswap", "pid": 18894, "ts": "2026-12-14T05:58:45Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-6615f92a6f", "ts": "2026-12-14T05:58:45Z"}
+{"build_sha": "nogit-a42462b56e", "elapsed_s": 66.12, "event": "build_ok", "ts": "2026-12-14T06:05:28Z"}
+{"build_sha": "nogit-a42462b56e", "event": "hotswap", "pid": 28110, "ts": "2026-12-14T06:05:29Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-802d8ec0f2", "ts": "2026-12-14T06:05:29Z"}
+{"event": "gate", "ok": true, "passed": 8, "total": 8, "ts": "2026-12-14T06:11:33Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-7bbcf2ccdb", "ts": "2026-12-14T06:11:33Z"}
+{"event": "gate", "ok": true, "passed": 9, "total": 9, "ts": "2026-12-14T06:12:15Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-e5c942e9fc", "ts": "2026-12-14T06:12:15Z"}
+{"event": "gate", "ok": true, "passed": 10, "total": 10, "ts": "2026-12-14T06:18:36Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-c0eb772627", "ts": "2026-12-14T06:18:36Z"}
+{"count": 19, "event": "pin_verifiers", "ts": "2026-12-14T06:20:56Z"}
+{"build_sha": "nogit-d94b1947ea", "elapsed_s": 61.39, "event": "build_ok", "ts": "2026-12-14T06:21:58Z"}
+{"build_sha": "nogit-d94b1947ea", "event": "hotswap", "pid": 49474, "ts": "2026-12-14T06:21:59Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-98cebfaeef", "ts": "2026-12-14T06:21:59Z"}
+{"event": "gate", "ok": false, "passed": 10, "total": 11, "ts": "2026-12-14T06:22:22Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-2f0a74190c", "ts": "2026-12-14T06:22:22Z"}
+{"build_sha": "nogit-065037186c", "elapsed_s": 20.44, "event": "build_ok", "ts": "2026-12-14T06:23:16Z"}
+{"build_sha": "nogit-065037186c", "event": "hotswap", "pid": 51743, "ts": "2026-12-14T06:23:17Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-240c61bcec", "ts": "2026-12-14T06:23:17Z"}
+{"event": "gate", "ok": false, "passed": 10, "total": 11, "ts": "2026-12-14T06:23:41Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-d826fcdf0a", "ts": "2026-12-14T06:23:41Z"}
+{"build_sha": "nogit-2e439ab5f9", "elapsed_s": 15.73, "event": "build_ok", "ts": "2026-12-14T06:24:30Z"}
+{"build_sha": "nogit-2e439ab5f9", "event": "hotswap", "pid": 54174, "ts": "2026-12-14T06:24:31Z", "verified": true}
+{"depth": 0, "event": "bus:on_project_upgrade", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-a92230e72f", "ts": "2026-12-14T06:24:31Z"}
+{"event": "gate", "ok": true, "passed": 11, "total": 11, "ts": "2026-12-14T06:24:43Z"}
+{"depth": 0, "event": "bus:on_gate_complete", "origin_project": "/Users/lewistham/cadence", "trace_id": "trace-1358d3e1b1", "ts": "2026-12-14T06:24:43Z"}

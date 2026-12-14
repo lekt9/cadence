@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-12-14T05:33:41Z",
+  "inner_goal": "Press one key anywhere on your Mac, speak naturally, and clean written text appears right where your cursor is \u2014 100% private and local on Apple Silicon.",
+  "outer_goal": "Continuously refine product-builder-harness taste model, evaluator calibration, and metapatterns from real shipped product evidence.",
+  "project_name": "Cadence",
+  "skill_root": "/Users/lewistham/.manus/skills/product-builder-harness",
+  "stop_rule": "Do not declare done until `harness_cli.py gate --project . --require-fresh` exits 0 across all contracts.",
+  "target": "swift-macos"
+}

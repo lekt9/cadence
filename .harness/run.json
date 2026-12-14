@@ -1,0 +1,35 @@
+{
+  "app_pid": 54174,
+  "harness_version": "0.1.4",
+  "last_build_rc": 0,
+  "live_build_sha": "nogit-2e439ab5f9",
+  "pinned_skills": {
+    "SKILL.md": "f5a3223772e9abfced34d5cabf331a1eb0b8c1b7a2fcd3480c514629df8bb3c8",
+    "references/taste-model.md": "84ae86e9d7e43f50183e47c8af757390935e28dc0d87ffc9b8c78b0339ad0969"
+  },
+  "pinned_verifiers": {
+    ".contracts/gates/regression-lifecycle-continuity.json": "2eb66ab7d0758086bb3f3c637ffad7bfab95f57bb2cd4deccffb7ad4388a9a24",
+    ".contracts/gates/stage-1-contract-spec.json": "3d110843bd503d9ec2e5fac12d1d6053d45aedf3be123503628c815e0b118b3d",
+    ".contracts/gates/stage-2-research-bakeoff.json": "8306cc49540eef36f809fa1fe7b25f3402ad592e292b6ed6bc393658763cde9a",
+    ".contracts/gates/stage-3-visual-baseline.json": "38fb0b31c76e861036c137321da5c5a7d26bb9b59a297e14298775af1a3baf59",
+    ".contracts/gates/stage-4-build-hotswap.json": "e845586cf60cce68372eecf1897035d94b0eff74351b42f0da47f41d0cda871b",
+    ".contracts/gates/stage-5-qa-api-core.json": "a9f846dd807a4abe13feee8410e41cf67f8565af4c3d65a9d9e063b8ad3d04bd",
+    ".contracts/gates/stage-5-qa-cua-installed.json": "2d551be4c64f72825fa56b62610834fb8a59d358b4218c86d9b43218b2363267",
+    ".contracts/gates/stage-5-qa-desktop-os.json": "aa0537792c73aaec0e2746d39516483f5901e742c6154f18e2b3fb6d53dadbce",
+    ".contracts/gates/stage-5-qa-ui-parity.json": "ec79b8c01a08390042d6b8f1942ee8a8c2b23f4df83cbf84296878a3273fff4d",
+    ".contracts/gates/stage-6-messaging.json": "180bebb3dbf099e0893283266032848b2b09818ef0475a711eb76a981c3ff0da",
+    ".contracts/gates/stage-7-gtm-launch.json": "18790f506628406916d710001c9c2e652bc7e33dccb03613c6d0dbfe7a83e15d",
+    ".harness/checks/qa_api_core.sh": "ea541b4b9d23d9876458141c8c94499cfc93d5b9ca5bb1ef37e9b38efb75c911",
+    ".harness/checks/qa_cua_installed.sh": "87daaa1b93cdbc1b812f573d978e273e92379c9f6bb36956523b6ca9ca92ce8f",
+    ".harness/checks/qa_desktop_os.sh": "68d36566c9c7739dc82f8b6d5b49351d32cec13f1d00bfd4680bc7b3a41dbf47",
+    ".harness/checks/qa_ui_parity.sh": "0910a86860e9cbeeb3aac7ff2405857214d033036b1e2debb849febddd17671b",
+    ".harness/checks/regression_lifecycle_continuity.py": "eddefe8c60553f7b1893d7faf46ac62aa715e5ee7358d6446881f8ec8c1acad4",
+    ".harness/checks/stage_1_contract_spec.sh": "e66e7ebb80dfa7e88fcd321032adefe26aa77138421018efc20649e2bfbc96e1",
+    ".harness/checks/stage_6_messaging.sh": "f7efdd50cb138bd65731a394805fe6aa9469e23834cba109636622cf90260d49",
+    ".harness/checks/stage_7_gtm_launch.sh": "5402496126686b12134514bb8948ca1e2d8bfb97ae551741de8e6b42062a4f87"
+  },
+  "project_name": "Cadence",
+  "target": "swift-macos",
+  "updated_at": "2026-12-14T06:24:31Z",
+  "workspace_build_sha": "nogit-2e439ab5f9"
+}

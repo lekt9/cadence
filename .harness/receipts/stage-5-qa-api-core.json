@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Formal state spec (Vibestack pnpm check when configured), Swift core unit/engine tests, and latency benchmarks pass",
+  "code": null,
+  "contract": "stage-5-qa-api-core",
+  "elapsed_s": 9.01,
+  "output_hash": null,
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 5,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "[Cadence Core Tests] Compiling & running native Swift core invariant tests...\nPASS TC-API-001-state-machine-transitions\nPASS TC-API-002-cancel-preserves-state\nPASS TC-API-005-app-profile-routing\nPASS TC-API-007-clipboard-snapshot-and-restore-unit\n[Cadence Core Tests] Running Python MLX daemon deterministic unit tests...\n=== 1. Deterministic Post-Processing & Profile Unit Tests ===\n  [PASS] All deterministic post-processing, profile, and storage tests passed!\n\n[Cadence Core Tests] ALL CORE TESTS PASSED.\n{\n  \"ok\": true,\n  \"checked_layers\": [\n    \"api_core\"\n  ],\n  \"errors\": []\n}\n",
+  "ts": "2026-12-14T06:24:42Z"
+}

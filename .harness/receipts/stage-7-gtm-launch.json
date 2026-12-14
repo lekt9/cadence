@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Audited banger launch video (.harness/outputs/launch_video.mp4), verified user access link/artifact, and X publish pack are ready (or published after user approval)",
+  "code": null,
+  "contract": "stage-7-gtm-launch",
+  "elapsed_s": 0.17,
+  "output_hash": "2179f841bae0df0bff48dedd77e28805cbe269717514495cea4924c6abedc1f0",
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 7,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "{\n  \"ok\": true,\n  \"screenshot_count\": 4,\n  \"video_count\": 1,\n  \"failures\": []\n}\nStage 7 GTM Launch gate passed\n",
+  "ts": "2026-12-14T06:24:43Z"
+}

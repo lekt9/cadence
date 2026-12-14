@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Installed native macOS .app passes menu bar, NSPanel non-focus-steal, hotkey, permission, clipboard restore, and clean app.log checks",
+  "code": null,
+  "contract": "stage-5-qa-desktop-os",
+  "elapsed_s": 0.09,
+  "output_hash": null,
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 5,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "{\n  \"ok\": true,\n  \"checked_layers\": [\n    \"desktop_os\"\n  ],\n  \"errors\": []\n}\nDesktop OS runtime log check passed\n",
+  "ts": "2026-12-14T06:24:43Z"
+}

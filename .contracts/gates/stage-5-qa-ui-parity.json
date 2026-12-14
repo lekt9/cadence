@@ -1,0 +1,26 @@
+{
+  "claim": "UI passes layman complexity/bloat audit (score >= 85) and live screenshots match frozen Stage 3 mockups",
+  "execution_host": "cloud",
+  "inputs": [
+    "Sources/**/*.swift",
+    ".harness/baseline/*.png",
+    ".harness/screenshots/*.png"
+  ],
+  "layer": "ui-parity",
+  "name": "stage-5-qa-ui-parity",
+  "require_fresh_build": true,
+  "requires": [
+    "stage-5-qa-api-core"
+  ],
+  "score_threshold": 85.0,
+  "skill_binding": true,
+  "stage": 5,
+  "test": [
+    "bash",
+    ".harness/checks/qa_ui_parity.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/qa_ui_parity.sh",
+    ".contracts/gates/stage-5-qa-ui-parity.json"
+  ]
+}

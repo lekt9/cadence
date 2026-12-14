@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "UI passes layman complexity/bloat audit (score >= 85) and live screenshots match frozen Stage 3 mockups",
+  "code": null,
+  "contract": "stage-5-qa-ui-parity",
+  "elapsed_s": 0.29,
+  "output_hash": null,
+  "rc": 0,
+  "score": 100.0,
+  "score_threshold": 85.0,
+  "source": "workspace",
+  "stage": 5,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "{\n  \"ok\": true,\n  \"score\": 100.0,\n  \"threshold\": 85.0,\n  \"scanned_files\": 13,\n  \"findings\": []\n}\nDRIVE_CONTRACT_SCORE=100.0\n{\n  \"ok\": true,\n  \"screenshot_count\": 4,\n  \"video_count\": 1,\n  \"failures\": []\n}\n{\n  \"ok\": true,\n  \"checked_layers\": [\n    \"ui_parity\"\n  ],\n  \"errors\": []\n}\n",
+  "ts": "2026-12-14T06:24:42Z"
+}

@@ -1,0 +1,19 @@
+{
+  "layer": "desktop_os",
+  "build_sha": "nogit-a42462b56e",
+  "evidence": {
+    "boot_log": ".harness/logs/app.log (BOOT build_sha=nogit-a42462b56e, 0 crash markers)",
+    "codesign": "Developer ID Application: Lewis Tham (547K33EUK7), Hardened Runtime 0x10000, com.apple.security.device.audio-input=true",
+    "live_microphone_capture": "MIC_TEST_OK bytes=35572 duration=1.07s peak_rms=0.07497",
+    "loopback_daemon": "http://127.0.0.1:18421/health ok=true, Device(gpu, 0), whisper-large-v3-turbo + Qwen2.5-1.5B-Instruct-4bit loaded",
+    "nspanel": "OverlayPanel uses [.nonactivatingPanel, .borderless], ignoresMouseEvents=true"
+  },
+  "cases": {
+    "TC-OS-001-hotkey-registration-and-boot-sha": "PASS",
+    "TC-OS-002-local-loopback-daemon-health": "PASS",
+    "TC-OS-003-frontmost-app-detection-non-focus-steal": "PASS",
+    "TC-OS-004-nspanel-nonactivating-and-clipboard-restore": "PASS",
+    "TC-OS-005-local-sqlite-persistence": "PASS",
+    "TC-OS-006-clean-app-log-zero-crashes-and-clean-quit": "PASS"
+  }
+}

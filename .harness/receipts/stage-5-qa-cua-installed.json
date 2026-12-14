@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Fresh CUA evaluator installs and exercises the real app end-to-end as a layman user and scores >= 85",
+  "code": null,
+  "contract": "stage-5-qa-cua-installed",
+  "elapsed_s": 0.24,
+  "output_hash": null,
+  "rc": 0,
+  "score": 96.0,
+  "score_threshold": 85.0,
+  "source": "workspace",
+  "stage": 5,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "{\n  \"ok\": true,\n  \"screenshot_count\": 4,\n  \"video_count\": 1,\n  \"failures\": []\n}\n{\n  \"ok\": true,\n  \"checked_layers\": [\n    \"cua_installed\"\n  ],\n  \"errors\": []\n}\nDRIVE_CONTRACT_SCORE=96.0\n",
+  "ts": "2026-12-14T06:24:43Z"
+}

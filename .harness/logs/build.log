@@ -1,0 +1,68 @@
+
+=== BUILD 2026-12-14T05:47:51Z build_sha=nogit-3bce0a4bab rc=0 (60.9s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-3bce0a4bab)...
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-3bce0a4bab)
+-rwxr-xr-x@ 1 lewistham  staff   994K Dec 14 13:47 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T05:51:22Z build_sha=nogit-3f5eb90b2e rc=0 (138.39s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-3f5eb90b2e)...
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-3f5eb90b2e)
+-rwxr-xr-x@ 1 lewistham  staff   994K Dec 14 13:51 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T05:55:44Z build_sha=nogit-eef7ba78b4 rc=0 (32.09s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-eef7ba78b4)...
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-eef7ba78b4)
+-rwxr-xr-x@ 1 lewistham  staff   1.0M Dec 14 13:55 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T05:58:44Z build_sha=nogit-faf24f6f7e rc=0 (22.98s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-faf24f6f7e)...
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-faf24f6f7e)
+-rwxr-xr-x@ 1 lewistham  staff   1.0M Dec 14 13:58 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T06:05:28Z build_sha=nogit-a42462b56e rc=0 (66.12s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-a42462b56e)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-a42462b56e)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 14:05 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T06:21:58Z build_sha=nogit-d94b1947ea rc=0 (61.39s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-d94b1947ea)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-d94b1947ea)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 14:21 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T06:23:16Z build_sha=nogit-065037186c rc=0 (20.44s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-065037186c)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-065037186c)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 14:23 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature
+
+=== BUILD 2026-12-14T06:24:30Z build_sha=nogit-2e439ab5f9 rc=0 (15.73s) ===
+==> Building Cadence native Swift binary (build_sha=nogit-2e439ab5f9)...
+==> Signing with identity: Developer ID Application: Lewis Tham (547K33EUK7) (Hardened Runtime + audio-input entitlement)
+==> Built native app bundle: /Users/lewistham/cadence/.build/dist/Cadence.app (build_sha=nogit-2e439ab5f9)
+-rwxr-xr-x@ 1 lewistham  staff   1.1M Dec 14 14:24 /Users/lewistham/cadence/.build/dist/Cadence.app/Contents/MacOS/Cadence
+
+--- STDERR ---
+/Users/lewistham/cadence/.build/dist/Cadence.app: replacing existing signature

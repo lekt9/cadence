@@ -1,0 +1,12 @@
+{
+  "product_name": "Cadence",
+  "version": "1.0.0",
+  "build_sha": "nogit-a42462b56e",
+  "launch_video": "/Users/lewistham/cadence/.harness/outputs/launch_video.mp4",
+  "release_archive": "/Users/lewistham/cadence/.harness/outputs/Cadence-1.0.0-arm64.zip",
+  "installed_app": "/Users/lewistham/Applications/Cadence.app",
+  "access_url": "file:///Users/lewistham/cadence/.harness/outputs/Cadence-1.0.0-arm64.zip",
+  "x_post_draft": "I built Cadence — a 100% local voice input method for Apple Silicon Macs.\n\nHold Right Option in any app (Slack, Mail, Notes, Cursor) and just talk:\n- Strips fillers & fixes self-corrections ('Tuesday, wait no, Thursday')\n- Never answers your questions like a chatbot\n- Keeps your clipboard untouched\n- 793 ms median speed on M5 via MLX\n- Zero cloud, zero account, zero subscription\n\nEvery word stays on your Mac.",
+  "publish_status": "READY_FOR_USER_APPROVAL",
+  "public_post_requires_explicit_user_approval": true
+}

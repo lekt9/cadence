@@ -1,0 +1,24 @@
+{
+  "claim": "Post-QA layman positioning, X launch copy, and video shot-list exist in .harness/artifacts/messaging.json and pass anti-AI-slop audit",
+  "execution_host": "cloud",
+  "inputs": [
+    ".harness/artifacts/messaging.json",
+    ".harness/outputs/messaging.md"
+  ],
+  "layer": "messaging",
+  "name": "stage-6-messaging",
+  "output": ".harness/artifacts/messaging.json",
+  "requires": [
+    "stage-5-qa-cua-installed"
+  ],
+  "skill_binding": true,
+  "stage": 6,
+  "test": [
+    "bash",
+    ".harness/checks/stage_6_messaging.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/stage_6_messaging.sh",
+    ".contracts/gates/stage-6-messaging.json"
+  ]
+}

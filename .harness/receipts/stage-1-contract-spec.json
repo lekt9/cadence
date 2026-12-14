@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "Product stories, scope cap (<=3 primary surfaces), Quint invariants, and BDD use-case behavioral test matrix covering every layer exist in spec/index.md and .harness/test_matrix.json",
+  "code": null,
+  "contract": "stage-1-contract-spec",
+  "elapsed_s": 0.1,
+  "output_hash": "3675c69b752d497e67183b2a3528300db6bd70a1d21d3b02bb63b84323b063dd",
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 1,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "{\n  \"ok\": true,\n  \"mode\": \"spec_only\",\n  \"use_case_count\": 6,\n  \"layer_test_counts\": {\n    \"api_core\": 10,\n    \"ui_parity\": 6,\n    \"desktop_os\": 6,\n    \"cua_installed\": 6\n  },\n  \"errors\": []\n}\n",
+  "ts": "2026-12-14T06:24:31Z"
+}

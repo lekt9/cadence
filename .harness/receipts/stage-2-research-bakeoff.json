@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "GitHub ranker, arXiv scan, and Apple Silicon engine bakeoff results are recorded in .harness/artifacts/bakeoff.md",
+  "code": null,
+  "contract": "stage-2-research-bakeoff",
+  "elapsed_s": 0.05,
+  "output_hash": "6dad5a6c9f9909bde018c358b31bcde128cec633ecdc56b09e54ef227b89a455",
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 2,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "",
+  "ts": "2026-12-14T06:24:31Z"
+}

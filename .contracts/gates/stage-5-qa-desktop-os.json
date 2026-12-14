@@ -1,0 +1,24 @@
+{
+  "claim": "Installed native macOS .app passes menu bar, NSPanel non-focus-steal, hotkey, permission, clipboard restore, and clean app.log checks",
+  "execution_host": "local",
+  "inputs": [
+    ".harness/logs/app.log",
+    ".harness/run.json"
+  ],
+  "layer": "desktop-os",
+  "name": "stage-5-qa-desktop-os",
+  "require_fresh_build": true,
+  "requires": [
+    "stage-5-qa-ui-parity"
+  ],
+  "skill_binding": true,
+  "stage": 5,
+  "test": [
+    "bash",
+    ".harness/checks/qa_desktop_os.sh"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/qa_desktop_os.sh",
+    ".contracts/gates/stage-5-qa-desktop-os.json"
+  ]
+}

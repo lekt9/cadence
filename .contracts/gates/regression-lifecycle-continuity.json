@@ -1,0 +1,24 @@
+{
+  "name": "regression-lifecycle-continuity",
+  "stage": 5,
+  "layer": "regression",
+  "fault_class": "socket-lifecycle",
+  "regression": true,
+  "claim": "macOS sleep/wake recovers AudioRecorder + HotkeyManager cleanly without zombie handles, preserves local MLX daemon connectivity, and maintains build_sha continuity across restarts",
+  "test": [
+    "python3",
+    ".harness/checks/regression_lifecycle_continuity.py"
+  ],
+  "verifier_inputs": [
+    ".harness/checks/regression_lifecycle_continuity.py",
+    ".contracts/gates/regression-lifecycle-continuity.json"
+  ],
+  "requires": [
+    "stage-4-build-hotswap"
+  ],
+  "required_flagship_skills": [
+    "lekt9/contract-graph",
+    "harness-regression-forge"
+  ],
+  "skill_binding": true
+}

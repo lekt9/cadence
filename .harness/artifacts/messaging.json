@@ -1,0 +1,40 @@
+{
+  "product_name": "Cadence",
+  "one_liner": "Press a key on your Mac, speak naturally, and watch clean text land in any app — 100% private on Apple Silicon.",
+  "headline": "Voice typing for Mac that actually stays on your Mac.",
+  "subheadline": "Hold Right Option in Slack, Mail, Notes, or Cursor. Cadence removes filler words, resolves mid-sentence corrections, preserves your clipboard, and finishes in under a second using local Apple Silicon MLX.",
+  "benefits": [
+    "Sub-second local speed (793 ms median on Apple M5) with zero cloud round-trips, zero login walls, and zero subscription fees.",
+    "Fixes real dictation annoyances: resolves spoken self-corrections ('Tuesday, wait no, Thursday'), never answers your questions like a chatbot, and adapts tone automatically between Slack, Mail, Notes, and code editors.",
+    "Built like a native Mac tool: frosted floating pill with zero buttons or focus theft, full-UTI clipboard preservation, local audio backup before inference so a dictation is never lost, and a 100/100 Apple HIG Settings window."
+  ],
+  "proof_points": [
+    "793 ms median warm end-to-end latency on Apple M5 (Whisper Large v3 Turbo + Qwen2.5-1.5B-Instruct-4bit on Metal GPU)",
+    "100% local loopback (127.0.0.1) — zero audio or text leaves your Mac",
+    "Developer-ID signed native Swift arm64 app with Hardened Runtime and CoreAudio microphone support",
+    "Full-UTI macOS clipboard snapshot and restore so copied images, links, and formatting stay untouched"
+  ],
+  "x_launch_post": "I built Cadence — a 100% local voice input method for Apple Silicon Macs.\n\nHold Right Option in any app (Slack, Mail, Notes, Cursor) and just talk:\n- Strips fillers & fixes self-corrections ('Tuesday, wait no, Thursday')\n- Never answers your questions like a chatbot\n- Keeps your clipboard untouched\n- 793 ms median speed on M5 via MLX\n- Zero cloud, zero account, zero subscription\n\nEvery word stays on your Mac.",
+  "video_script": [
+    {
+      "time": "0:00-0:04",
+      "visual": "Minimal Apple desktop macro establishing shot with subtle frosted waveform glow",
+      "caption": "Voice typing on Mac shouldn't need the cloud."
+    },
+    {
+      "time": "0:04-0:09",
+      "visual": "Live Cadence frosted pill floating under macOS Notes as text lands cleanly",
+      "caption": "Hold Right Option. Speak naturally. 793 ms on Apple Silicon."
+    },
+    {
+      "time": "0:09-0:13",
+      "visual": "Live Cadence Settings & Dictionary windows in native light macOS chrome",
+      "caption": "Adapts to Slack, Mail, Notes, and code. Keeps your clipboard intact."
+    },
+    {
+      "time": "0:13-0:16",
+      "visual": "Clean Cadence end card",
+      "caption": "Cadence — Private voice input for Mac. Runs 100% locally on MLX."
+    }
+  ]
+}

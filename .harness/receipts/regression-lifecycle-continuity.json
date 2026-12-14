@@ -1,0 +1,17 @@
+{
+  "build_sha": "nogit-2e439ab5f9",
+  "claim": "macOS sleep/wake recovers AudioRecorder + HotkeyManager cleanly without zombie handles, preserves local MLX daemon connectivity, and maintains build_sha continuity across restarts",
+  "code": null,
+  "contract": "regression-lifecycle-continuity",
+  "elapsed_s": 1.92,
+  "output_hash": null,
+  "rc": 0,
+  "score": null,
+  "score_threshold": null,
+  "source": "workspace",
+  "stage": 5,
+  "status": "PASS",
+  "stderr_tail": "",
+  "stdout_tail": "{\n  \"ok\": true,\n  \"contract\": \"regression-lifecycle-continuity\",\n  \"build_sha\": \"nogit-2e439ab5f9\",\n  \"sleep_wake_recovery\": \"PASS\",\n  \"post_wake_coreaudio_capture\": \"PASS\",\n  \"daemon_continuity\": \"verified_warm\"\n}\n",
+  "ts": "2026-12-14T06:24:33Z"
+}
